@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <title>border-Image</title>
+</head>
+<body style="background-color:white;">
+<div class="navbar">
+
+    <div class="dropdown">
+        <button class="dropbtn">
+          <i class="fa fa-caret-down">Lessons</i>
+        </button>
+        <div class="dropdown-content">
+          <a href="Relations.html">General Annuity</a>
+          <a href="Function.html">Present Value Of Annuity</a>
+          <a href="Evaluation.html">Future Value Of Annuity</a>
+          <a href="Operation.html">Present Value Of Deferred Annuity</a>
+        </div>
+      </div>
+
+      <a href="Navbar.html">About us</a>
+         </div>
+  </div> 
+</div>
+</head>
+<body>
+    <div class="wrapper">
+	<img src="image/deferred.png"/>
+  <p>You probably already know what an Annuity is right? but what about Deferred Annuity? well a deferred annuity delays payments until a future date.</p>
+  <img src="image/deferred1.png"/>
+  <p>
+P = R × [ (1 − (1 − i)−(k + n)) / i ] − R × [ (1 − (1 − i)−k) / i ]
+<br>
+P – Present Value of the annuity
+<br>
+R – Periodic Payment (regular deposit or withdrawal)
+<br>
+i – Periodic Interest Rate (annual rate ÷ number of compounding periods per year)
+<br>
+n – Total Number of Payment Periods (m × t)
+<br>
+m – Number of compounding periods per year
+<br>
+t – Time in years
+<br>
+k – Deferred periods (number of periods before payments begin)</p>
+  <img src="image/deferred3.png"/>
+  <p>Given:
+    <br>
+R = ₱480,000 (yearly withdrawal)
+<br>
+i = 0.05 (5% annual interest rate)
+<br>
+n = 8 (number of withdrawals)
+<br>
+k = 5 (deferred for 5 years before the first withdrawal)
+<br>
+<br>
+We are looking for the present value (P) — the amount that must be deposited today.
+<br>
+Formula for Present Value of a Deferred Annuity (Ordinary):
+<br>
+P = R × [(1 − (1 + i)−n) / i] × (1 + i)−k
+<br>
+Step 1: Substitute the values
+<br>
+P = 480,000 × [(1 − (1 + 0.05)−8) / 0.05] × (1 + 0.05)−5
+<br>
+
+Step 2: Compute inside the brackets
+<br>
+(1 + 0.05)−8 = (1.05)−8 = 1 / 1.05⁸ = 1 / 1.477455 = 0.677
+<br>
+1 − 0.677 = 0.323
+<br>
+0.323 / 0.05 = 6.46
+<br>
+Step 3: Compute deferred factor
+<br>
+(1 + 0.05)−5 = 1 / 1.05⁵ = 1 / 1.2762815 = 0.7835
+<br>
+Step 4: Multiply all together
+<br>
+P = 480,000 × 6.46 × 0.7835
+<br>
+P = 480,000 × 5.05 = ₱2,424,000
+<br>
+
+Final Answer:
+<br>
+P = ₱2,424,000</p>
+</div>
+</body>
+</html>
